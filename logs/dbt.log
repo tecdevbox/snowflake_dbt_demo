@@ -1,0 +1,117 @@
+[0m15:56:31.054345 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 15:56:31.160337 | a3a9680d-0204-45f6-a6b7-e8af045199c1 ==============================
+[0m15:56:31.160337 [info ] [MainThread]: Running with dbt=1.10.11
+[0m15:56:31.160337 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt init snowflake_project', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\LMawuny\\.dbt', 'static_parser': 'True', 'write_json': 'True'}
+[0m15:56:31.191429 [debug] [MainThread]: Starter project path: C:\Users\LMawuny\snowflake_dbt_demo\dbt-snf-env\Lib\site-packages\dbt\include\starter_project
+[0m15:56:31.206552 [info ] [MainThread]: 
+Your new dbt project "snowflake_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:56:31.206552 [info ] [MainThread]: Setting up your profile.
+[0m16:01:44.039263 [info ] [MainThread]: Profile snowflake_project written to C:\Users\LMawuny\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m16:01:44.042531 [debug] [MainThread]: Command `dbt init` succeeded at 16:01:44.042531 after 313.04 seconds
+[0m16:01:44.043498 [debug] [MainThread]: Flushing usage events
+[0m16:04:46.280370 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 16:04:46.377192 | b323d79b-b833-46b6-9f6c-7c76f24aec32 ==============================
+[0m16:04:46.377192 [info ] [MainThread]: Running with dbt=1.10.11
+[0m16:04:46.379745 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'printer_width': '80', 'log_path': 'logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\LMawuny\\.dbt'}
+[0m16:04:46.380936 [info ] [MainThread]: dbt version: 1.10.11
+[0m16:04:46.396169 [info ] [MainThread]: python version: 3.12.7
+[0m16:04:46.396169 [info ] [MainThread]: python path: C:\Users\LMawuny\snowflake_dbt_demo\dbt-snf-env\Scripts\python.exe
+[0m16:04:46.397134 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m16:04:46.397470 [info ] [MainThread]: target not specified in profile 'demo_dbt_core', using 'default'
+[0m16:04:46.689105 [info ] [MainThread]: Using profiles dir at C:\Users\LMawuny\.dbt
+[0m16:04:46.689105 [info ] [MainThread]: Using profiles.yml file at C:\Users\LMawuny\.dbt\profiles.yml
+[0m16:04:46.689105 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\LMawuny\snowflake_dbt_demo\dbt_project.yml
+[0m16:04:46.691111 [info ] [MainThread]: Configuration:
+[0m16:04:46.691111 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m16:04:46.691111 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m16:04:46.691111 [info ] [MainThread]: Required dependencies:
+[0m16:04:46.691111 [debug] [MainThread]: Executing "git --help"
+[0m16:04:46.734983 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:04:46.734983 [debug] [MainThread]: STDERR: "b''"
+[0m16:04:46.734983 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:04:46.734983 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m16:04:46.734983 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m16:04:46.734983 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  The profile 'demo_dbt_core' does not have a target named 'default'. The valid target names for this profile are:
+   - dev1
+
+
+[0m16:04:46.734983 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\LMawuny\snowflake_dbt_demo\dbt_project.yml> not found
+
+[0m16:04:46.734983 [debug] [MainThread]: Command `dbt debug` failed at 16:04:46.734983 after 0.50 seconds
+[0m16:04:46.734983 [debug] [MainThread]: Flushing usage events
+[0m12:02:39.197574 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 12:02:39.297210 | 543f3527-ac31-4abb-83a4-e06bb8135fa2 ==============================
+[0m12:02:39.297210 [info ] [MainThread]: Running with dbt=1.10.11
+[0m12:02:39.297210 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt init bigquery_project', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'empty': 'None', 'log_cache_events': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'C:\\Users\\LMawuny\\.dbt'}
+[0m12:02:39.316936 [debug] [MainThread]: Starter project path: C:\Users\LMawuny\snowflake_dbt_demo\dbt-snf-env\Lib\site-packages\dbt\include\starter_project
+[0m12:02:39.352729 [info ] [MainThread]: 
+Your new dbt project "bigquery_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:02:39.352729 [info ] [MainThread]: Setting up your profile.
+[0m12:02:48.249592 [error] [MainThread]: Encountered an error:
+
+[0m12:02:48.349700 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\LMawuny\snowflake_dbt_demo\dbt-snf-env\Lib\site-packages\dbt\cli\requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LMawuny\snowflake_dbt_demo\dbt-snf-env\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LMawuny\snowflake_dbt_demo\dbt-snf-env\Lib\site-packages\dbt\cli\main.py", line 483, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Users\LMawuny\snowflake_dbt_demo\dbt-snf-env\Lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "C:\Users\LMawuny\snowflake_dbt_demo\dbt-snf-env\Lib\site-packages\dbt\task\init.py", line 261, in setup_profile
+    adapter = self.ask_for_adapter_choice()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LMawuny\snowflake_dbt_demo\dbt-snf-env\Lib\site-packages\dbt\task\init.py", line 242, in ask_for_adapter_choice
+    numeric_choice = click.prompt(prompt_msg, type=click.INT)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LMawuny\snowflake_dbt_demo\dbt-snf-env\Lib\site-packages\click\termui.py", line 168, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LMawuny\snowflake_dbt_demo\dbt-snf-env\Lib\site-packages\click\termui.py", line 151, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m12:02:48.349700 [debug] [MainThread]: Command `dbt init` failed at 12:02:48.349700 after 9.24 seconds
+[0m12:02:48.349700 [debug] [MainThread]: Flushing usage events
